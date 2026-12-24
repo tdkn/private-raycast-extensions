@@ -1,0 +1,59 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "ai-usage",
+  "title": "AI Usage",
+  "description": "Check Claude and ChatGPT usage limits and reset times",
+  "icon": "icon.png",
+  "author": "tdkn",
+  "categories": [
+    "Developer Tools"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "menu-bar",
+      "title": "ChatGPT Usage Menu Bar",
+      "description": "Show the percentage of ChatGPT quota remaining in the menu bar",
+      "mode": "menu-bar",
+      "interval": "2m"
+    },
+    {
+      "name": "claude-menu-bar",
+      "title": "Claude Usage Menu Bar",
+      "description": "Show the percentage of Claude quota remaining in the menu bar",
+      "mode": "menu-bar",
+      "interval": "2m"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.16.2"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.1.1",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "eslint": "^9.38.0",
+    "prettier": "^3.0.3",
+    "typescript": "^5.2.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist -o dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "test": "node --test test/*.test.mjs"
+  },
+  "platforms": [
+    "macOS"
+  ],
+  "widgets": [
+    {
+      "name": "usage",
+      "title": "AI Usage",
+      "description": "Show Claude and ChatGPT limits and reset times",
+      "interval": "2m",
+      "icon": "icon.png"
+    }
+  ],
+  "type": "module"
+}
